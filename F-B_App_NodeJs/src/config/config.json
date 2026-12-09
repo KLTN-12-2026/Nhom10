@@ -1,0 +1,39 @@
+{
+  "development": {
+    "username": "mac",
+    "password": "1111",
+    "database": "f_and_b_app",
+    "host": "127.0.0.1",
+    "dialect": "postgres",
+    "loging": false,
+    "query": {
+      "raw": true
+    },
+    "timezone": "+07:00",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  },
+  "test": {
+    "username": "mac",
+    "password": "1111",
+    "database": "f_and_b_app",
+    "host": "127.0.0.1",
+    "dialect": "postgres",
+    "loging": false,
+    "query": {
+      "raw": true
+    },
+    "timezone": "+07:00"
+  },
+  "production": {
+    "username": "root",
+    "password": null,
+    "database": "database_production",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}

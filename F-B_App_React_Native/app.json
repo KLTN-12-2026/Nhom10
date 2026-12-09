@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "F_And_B_Pro",
+    "slug": "fandbpro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo_fufu.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them with your friends.",
+          "cameraPermission": "We need access to your camera to let you take photos.",
+          "microphonePermission": "We need access to your microphone for recording audio in videos."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow F&B_Pro to access your camera",
+          "microphonePermission": "Allow F&B_Pro to access your microphone",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash_new.png",
+          "backgroundColor": "#1b7f63",
+          "imageWidth": 200
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f556f2d6-017a-47e0-bbfa-e5435deba7ee"
+      }
+    },
+    "owner": "dangnam"
+  }
+}
